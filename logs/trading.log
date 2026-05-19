@@ -1,0 +1,542 @@
+[2026-05-19 16:23:15] [DEBUG] [bot.orders] — Placing MARKET order: symbol=BTCUSDT, side=BUY, quantity=0.01
+[2026-05-19 16:23:16] [ERROR] [bot.orders] — Error placing MARKET order: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:16] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 58, in place_order
+    response = place_market_order(symbol, side, quantity)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:18] [DEBUG] [bot.orders] — Placing LIMIT order: symbol=BTCUSDT, side=SELL, quantity=0.01, price=30000.0
+[2026-05-19 16:23:19] [ERROR] [bot.orders] — Error placing LIMIT order: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:19] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 60, in place_order
+    response = place_limit_order(symbol, side, quantity, price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:21] [DEBUG] [bot.orders] — Placing STOP_LIMIT order: symbol=BTCUSDT, side=BUY, quantity=0.01, price=29000.0, stop_price=28500.0
+[2026-05-19 16:23:22] [ERROR] [bot.orders] — Error placing STOP_LIMIT order: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:22] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 62, in place_order
+    response = place_stop_limit_order(symbol, side, quantity, price, stop_price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:24] [DEBUG] [bot.orders] — Fetching account balance
+[2026-05-19 16:23:25] [ERROR] [bot.orders] — Error fetching account balance: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:23:25] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 80, in account
+    balances = get_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+[2026-05-19 16:34:39] [DEBUG] [bot.orders] — Placing MARKET order: symbol=BTCUSDT, side=BUY, quantity=0.01
+[2026-05-19 16:34:40] [ERROR] [bot.orders] — Error placing MARKET order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:40] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 58, in place_order
+    response = place_market_order(symbol, side, quantity)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:42] [DEBUG] [bot.orders] — Placing LIMIT order: symbol=BTCUSDT, side=SELL, quantity=0.01, price=30000.0
+[2026-05-19 16:34:43] [ERROR] [bot.orders] — Error placing LIMIT order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:43] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 60, in place_order
+    response = place_limit_order(symbol, side, quantity, price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:45] [DEBUG] [bot.orders] — Placing STOP_LIMIT order: symbol=BTCUSDT, side=BUY, quantity=0.01, price=29000.0, stop_price=28500.0
+[2026-05-19 16:34:46] [ERROR] [bot.orders] — Error placing STOP_LIMIT order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:46] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 62, in place_order
+    response = place_stop_limit_order(symbol, side, quantity, price, stop_price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:48] [DEBUG] [bot.orders] — Fetching account balance
+[2026-05-19 16:34:49] [ERROR] [bot.orders] — Error fetching account balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:34:49] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 80, in account
+    balances = get_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:24] [DEBUG] [bot.orders] — Placing MARKET order: symbol=BTCUSDT, side=BUY, quantity=0.01
+[2026-05-19 16:36:25] [ERROR] [bot.orders] — Error placing MARKET order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:25] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 58, in place_order
+    response = place_market_order(symbol, side, quantity)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 12, in place_market_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:27] [DEBUG] [bot.orders] — Placing LIMIT order: symbol=BTCUSDT, side=SELL, quantity=0.01, price=30000.0
+[2026-05-19 16:36:28] [ERROR] [bot.orders] — Error placing LIMIT order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:28] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 60, in place_order
+    response = place_limit_order(symbol, side, quantity, price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:30] [DEBUG] [bot.orders] — Placing STOP_LIMIT order: symbol=BTCUSDT, side=BUY, quantity=0.01, price=29000.0, stop_price=28500.0
+[2026-05-19 16:36:31] [ERROR] [bot.orders] — Error placing STOP_LIMIT order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:31] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 62, in place_order
+    response = place_stop_limit_order(symbol, side, quantity, price, stop_price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:33] [DEBUG] [bot.orders] — Fetching account balance
+[2026-05-19 16:36:34] [ERROR] [bot.orders] — Error fetching account balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:36:34] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 80, in account
+    balances = get_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 65, in get_account_balance
+    balances = client.futures_account_balance()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 8369, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-05-19 16:41:18] [DEBUG] [bot.orders] — Placing MARKET order: symbol=BTCUSDT, side=BUY, quantity=0.01
+[2026-05-19 16:41:19] [DEBUG] [bot.orders] — MARKET order response: {'orderId': 13162035004, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ36bc7c1874ea7ea931c363', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779189079730}
+[2026-05-19 16:41:21] [DEBUG] [bot.orders] — Placing LIMIT order: symbol=BTCUSDT, side=SELL, quantity=0.01, price=30000.0
+[2026-05-19 16:41:22] [ERROR] [bot.orders] — Error placing LIMIT order: APIError(code=-4024): Limit price can't be lower than 73112.20.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4024): Limit price can't be lower than 73112.20.
+[2026-05-19 16:41:22] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 60, in place_order
+    response = place_limit_order(symbol, side, quantity, price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 28, in place_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4024): Limit price can't be lower than 73112.20.
+[2026-05-19 16:41:25] [DEBUG] [bot.orders] — Placing STOP_LIMIT order: symbol=BTCUSDT, side=BUY, quantity=0.01, price=29000.0, stop_price=28500.0
+[2026-05-19 16:41:25] [ERROR] [bot.orders] — Error placing STOP_LIMIT order: APIError(code=-2021): Order would immediately trigger.
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2021): Order would immediately trigger.
+[2026-05-19 16:41:25] [ERROR] [cli] — CLI Error
+Traceback (most recent call last):
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\cli.py", line 62, in place_order
+    response = place_stop_limit_order(symbol, side, quantity, price, stop_price)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\bot\orders.py", line 46, in place_stop_limit_order
+    response = client.futures_create_order(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Samarth\OneDrive\trading_bot\trading bot\venv\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2021): Order would immediately trigger.
+[2026-05-19 16:41:28] [DEBUG] [bot.orders] — Fetching account balance
+[2026-05-19 16:41:29] [DEBUG] [bot.orders] — Account balance response: [{'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'FDUSD', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'U', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'BNB', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'ETH', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'BTC', 'balance': '0.01000000', 'crossWalletBalance': '0.01000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.01000000', 'maxWithdrawAmount': '0.01000000', 'marginAvailable': True, 'updateTime': 1779188331063}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'USDT', 'balance': '4999.69210800', 'crossWalletBalance': '4999.69210800', 'crossUnPnl': '-0.15506865', 'availableBalance': '4961.05829278', 'maxWithdrawAmount': '4961.05829278', 'marginAvailable': True, 'updateTime': 1779189079731}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'USD1', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'AuuXSgoCoCsRmY', 'asset': 'USDC', 'balance': '5000.00000000', 'crossWalletBalance': '5000.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '5000.00000000', 'maxWithdrawAmount': '5000.00000000', 'marginAvailable': True, 'updateTime': 1779188331040}]
+[2026-05-19 16:41:29] [DEBUG] [bot.orders] — Fetching open positions
+[2026-05-19 16:41:30] [DEBUG] [bot.orders] — Open positions response: [{'symbol': 'BTCUSDT', 'positionSide': 'BOTH', 'positionAmt': '0.0100', 'entryPrice': '76973.0', 'breakEvenPrice': '77003.7892', 'markPrice': '76957.50335145', 'unRealizedProfit': '-0.15496648', 'liquidationPrice': '0', 'isolatedMargin': '0', 'notional': '769.57503351', 'marginAsset': 'USDT', 'isolatedWallet': '0', 'initialMargin': '38.47875168', 'maintMargin': '3.07830013', 'positionInitialMargin': '38.47875168', 'openOrderInitialMargin': '0', 'adl': 0, 'bidNotional': '0', 'askNotional': '0', 'updateTime': 1779189079731}]
+[2026-05-19 16:42:40] [DEBUG] [bot.orders] — Placing LIMIT order: symbol=BTCUSDT, side=SELL, quantity=0.01, price=80000.0
+[2026-05-19 16:42:40] [DEBUG] [bot.orders] — LIMIT order response: {'orderId': 13162041360, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3069b5b3cd2983392273d', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779189160715}
+[2026-05-19 16:42:55] [DEBUG] [bot.orders] — Placing STOP_LIMIT order: symbol=BTCUSDT, side=BUY, quantity=0.01, price=78000.0, stop_price=77500.0
+[2026-05-19 16:42:56] [DEBUG] [bot.orders] — STOP_LIMIT order response: {'algoId': 1000000079599166, 'clientAlgoId': 'x-Cb7ytekJe53a93de31e6bc962d3b69', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '77500.00', 'price': '78000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1779189176125, 'updateTime': 1779189176131, 'triggerTime': 0, 'goodTillDate': 0}

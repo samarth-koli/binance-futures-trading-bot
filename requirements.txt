@@ -1,0 +1,4 @@
+python-binance
+typer[all]
+rich
+python-dotenv
